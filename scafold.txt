@@ -1,0 +1,1 @@
+ Scaffold-DbContext "Host=localhost;Port=5432;Database=AmazonG;Username=postgres;Password=postgres" Npgsql.EntityFrameworkCore.PostgreSQL -OutputDir Models -Context PostgresDbContext -NoPluralize
